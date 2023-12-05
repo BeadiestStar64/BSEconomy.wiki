@@ -4,4 +4,5 @@
 |money|bseconomy.everyone (誰でも利用できます)|/money (MCID)|実行したプレイヤーの銀行残高を表示します。|
 |bank|bseconomy.admin (権限プラグインを使用しない場合、op権限が必要です)|[こちら]()で詳しく紹介します|BSEconomyの様々な設定等を行います。|
 
-#  bankコマンドの引数一覧
+# bankコマンドの引数一覧
+test
