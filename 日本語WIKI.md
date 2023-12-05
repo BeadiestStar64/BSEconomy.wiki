@@ -10,7 +10,7 @@ BSCoreプラグインは、BSシリーズプラグイン同士の連携を担当
 
 導入後にそれぞれのBSシリーズプラグインのconfirg.yml内で`Use_BSCore: true`に設定することによって、BSCoreプラグインが機能します。
 
-**[BSCoreプラグインはこちら]()**
+**[BSCoreプラグインはこちら](https://github.com/BeadiestStar64/BSCore)**
 
 # コマンド一覧
 |コマンド名|必要な権限(デフォルト)|使い方|コマンド内容|
